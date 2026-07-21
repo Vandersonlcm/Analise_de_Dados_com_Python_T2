@@ -1,0 +1,17 @@
+# Bibliotecas principais para análise de dados
+pandas==2.2.2
+numpy==1.26.4
+
+# Conexão com MySQL
+mysql-connector-python==9.0.0
+
+# Visualização de dados
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Ambiente interativo
+jupyter==1.0.0
+notebook==7.2.2
+
+# Utilitários adicionais
+python-dotenv==1.0.1

@@ -1,0 +1,12 @@
+# Ambiente virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Dados
+Data/*.csv
+
+# Logs
+*.log
